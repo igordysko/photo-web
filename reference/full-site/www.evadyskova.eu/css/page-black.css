@@ -1,0 +1,26 @@
+.page-wrapper {
+	background-color: rgb(39,39,39);
+	color: #F8F8F8;
+}
+
+.page-wrapper-dark {
+	background-color: rgb(20,20,20);
+}
+
+.page-separator {
+	background-color: #F5F5F5;
+}
+
+.w3-top {
+	background-color: rgb(25,25,25); 		/* rgb(25,25,25);   rgb(29,29,22)*/
+	opacity: 0.95;
+	color: #F8F8F8;
+}
+
+.page-wrapper-dark .w3-content {
+	opacity: 0.9;
+}
+
+.gallery-font {
+	color: rgb(39,39,39);
+}
